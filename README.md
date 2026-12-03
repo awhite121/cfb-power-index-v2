@@ -79,6 +79,8 @@ The reviewed production snapshot contains 902 game records and 124 ranked teams 
 
 ## Repository and deployment
 
+[Production deployment inventory and recovered configuration](docs/production-snapshot/README.md).
+
 The public React application is the primary product. The original Streamlit implementation is preserved for historical research. Production was built using the original source plus deployment-specific overlays; until those files are synchronized, this repository is not a complete reproducible checkout of the React release.
 
 - [Live React application](https://cfb-power-index-live-2026.vercel.app/)

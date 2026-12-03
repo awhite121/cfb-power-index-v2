@@ -1,0 +1,192 @@
+{
+  "deployment": "dpl_DkezxboywUY8ufG1C9N2KHHqp9D9",
+  "base_commit": "0f74d82969595a497c4191f8dbdbe7b42bc5df9d",
+  "complete": false,
+  "source_files": [
+    {
+      "path": "Dockerfile.vercel",
+      "vercel_file_id": "7e7e6f08b498ce8b4d72001f42062adaf39b90ee",
+      "archived": false
+    },
+    {
+      "path": "api_extensions.py",
+      "vercel_file_id": "465c553001420366357075901ef092af01fe7ea3",
+      "archived": false
+    },
+    {
+      "path": "api_patch.py",
+      "vercel_file_id": "546e991a94000788eaa620d29abbead22c62ecb0",
+      "archived": false
+    },
+    {
+      "path": "cfb-core.b64",
+      "vercel_file_id": "4faa509bdff44e0cb6804d45fc742e204a9d7018",
+      "archived": false
+    },
+    {
+      "path": "cfb-nginx.conf",
+      "vercel_file_id": "d9d49272244172ad6868cfeba4163640e77424fd",
+      "archived": true
+    },
+    {
+      "path": "cfb_feed.py",
+      "vercel_file_id": "eebaaf688f943320edfe1e7e58aa651ec44e7abd",
+      "archived": false
+    },
+    {
+      "path": "cleanup_patch.py",
+      "vercel_file_id": "d1c85fa195c21010e7b4e9910f400583dbf09a86",
+      "archived": false
+    },
+    {
+      "path": "final_api_patch.py",
+      "vercel_file_id": "d6483c72ef9b22e17b70b4e9ed4964059b36693c",
+      "archived": false
+    },
+    {
+      "path": "game_personnel.py",
+      "vercel_file_id": "9640363baf86c54fdc343992b25c222123260f85",
+      "archived": false
+    },
+    {
+      "path": "improved_availability.py",
+      "vercel_file_id": "8492dc351add17a593621ba635e1f6434290a8ef",
+      "archived": false
+    },
+    {
+      "path": "operations_api_patch.py",
+      "vercel_file_id": "b5fc7e48157d8cc059cc4433126bb93d3551c94b",
+      "archived": false
+    },
+    {
+      "path": "personnel_patch.py",
+      "vercel_file_id": "19d4fb13ad8a9473b41447124faec2305b31319e",
+      "archived": false
+    },
+    {
+      "path": "personnel_polish.py",
+      "vercel_file_id": "a2e43bb339ad6b0bb9d63932ca6a02c95d528be3",
+      "archived": false
+    },
+    {
+      "path": "platform-upgrade.b64",
+      "vercel_file_id": "7300134fcb625afefc92b655bb2c6255cdc55119",
+      "archived": false
+    },
+    {
+      "path": "react/analytics.css",
+      "vercel_file_id": "b0e28373464cf51eaf5c2a06ce84d980a2825af9",
+      "archived": false
+    },
+    {
+      "path": "react/analytics.jsx",
+      "vercel_file_id": "a2e5627aceedbe9c91b5e6f047dd5b424168c9c3",
+      "archived": false
+    },
+    {
+      "path": "react/extra.jsx",
+      "vercel_file_id": "7f4d74fa4274370463071eb8ca6cc18b052822e8",
+      "archived": false
+    },
+    {
+      "path": "react/final_patch.mjs",
+      "vercel_file_id": "515cb4e6f415fe01199a5a864cec6be1bf2a86b0",
+      "archived": false
+    },
+    {
+      "path": "react/index.html",
+      "vercel_file_id": "08468a3b2aeffede74595536a9d2dbb3e31ce3fd",
+      "archived": true
+    },
+    {
+      "path": "react/operations.jsx",
+      "vercel_file_id": "7f88bc6f0b97dffd7a158a03b4139b4d759a9e26",
+      "archived": false
+    },
+    {
+      "path": "react/operations_patch.mjs",
+      "vercel_file_id": "666506a7b9dae1af3a9c43889957a39ff87f8ef7",
+      "archived": false
+    },
+    {
+      "path": "react/package.json",
+      "vercel_file_id": "6559d717f0efb7da1d69ec02cca7be6827a14bf8",
+      "archived": true
+    },
+    {
+      "path": "react/patch.mjs",
+      "vercel_file_id": "19784e4fd2c6aec273173c037d937d8986957984",
+      "archived": false
+    },
+    {
+      "path": "react/src.jsx",
+      "vercel_file_id": "06978da789a4273f4a93d0be7d753186c2ad6c05",
+      "archived": false
+    },
+    {
+      "path": "react/style.css",
+      "vercel_file_id": "fbf358679a7ad896cfcc404d8dca7e6582e94ec4",
+      "archived": false
+    },
+    {
+      "path": "react_api.py",
+      "vercel_file_id": "d679305de13e81626eaeb7c4f04000ed28143e53",
+      "archived": false
+    },
+    {
+      "path": "reconcile_upgrade.py",
+      "vercel_file_id": "4fcb82159c841a2d049d61b574751975f48493b0",
+      "archived": false
+    },
+    {
+      "path": "repair_ops_adapter.py",
+      "vercel_file_id": "7bc5553a39b15f5e67abfdc2e58f1396f78ce8f0",
+      "archived": true
+    },
+    {
+      "path": "research-upgrade.b64",
+      "vercel_file_id": "a07a4239d6ff10da1b8c4505067ba7721a06983e",
+      "archived": false
+    },
+    {
+      "path": "roster_fix.py",
+      "vercel_file_id": "4dc98d1187019b028e4e0ad65a6a622063eae2be",
+      "archived": false
+    },
+    {
+      "path": "start.sh",
+      "vercel_file_id": "93b34ff6de9fec98a3ab8eb762f57075472fac36",
+      "archived": true
+    },
+    {
+      "path": "test_native_analytics.py",
+      "vercel_file_id": "39b034ce5a7f4aaa93ad19a0916c57357b7d81ba",
+      "archived": false
+    },
+    {
+      "path": "test_personnel.py",
+      "vercel_file_id": "f55e4da26622027853c82ac7f8b748543fe3aa37",
+      "archived": false
+    },
+    {
+      "path": "test_verified.py",
+      "vercel_file_id": "6a6e2be191c3fb383754c722ae7af192f95f62bf",
+      "archived": false
+    },
+    {
+      "path": "vercel.json",
+      "vercel_file_id": "1ef6512e58ee0494d030bf2abc528b589fa39a91",
+      "archived": true
+    },
+    {
+      "path": "verified_roster.py",
+      "vercel_file_id": "c456c261fd1915938fb543d791b2a8831580dd2c",
+      "archived": false
+    },
+    {
+      "path": "verify_personnel_live.py",
+      "vercel_file_id": "16b9a4c273e6c3864e1be23483b5df3b6b4af769",
+      "archived": false
+    }
+  ]
+}
