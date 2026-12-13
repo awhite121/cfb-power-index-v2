@@ -16,7 +16,7 @@ CFB Power Index is a full-stack college football analytics platform that combine
 | Rankings | Independent Power Index, AP Top 25 and ESPN FPI |
 | Teams | Schedules, rating breakdowns, efficiency, observed starters, rosters and reported availability |
 | Matchups | Win probabilities, projected margins, game details and custom game predictor |
-| Playoffs | Committee-aware 12-team bracket projections, championship scenarios and title probabilities |
+| Playoffs | Official 12-team bracket, bowl schedule, locked six-model forecasts and title probabilities |
 | Research | Opponent-adjusted metrics, model validation, calibration, prediction history, transfer analysis and pipeline health |
 
 ## Architecture
@@ -25,7 +25,7 @@ CFB Power Index is a full-stack college football analytics platform that combine
 flowchart TD
     A[ESPN and SportsDataverse] --> B[Python ingestion and feature engineering]
     C[CFP committee rankings] --> B
-    B --> D[Ratings, ML and Monte Carlo simulation]
+    B --> D[Ratings, ML and bracket probability engine]
     D --> E[(Supabase PostgreSQL)]
     D --> F[Python JSON API]
     E --> F
@@ -53,16 +53,21 @@ Game projections use predictive point-rating differences, a 2.4-point home-field
 
 Research models incorporate opponent-adjusted EPA, success rate, passing/rushing efficiency, explosiveness and yards per play. Ridge regression and gradient boosting are evaluated using chronological holdouts and matched games.
 
-### Model validation
+### Model validation and postseason coverage
 
-December 3, 2026 snapshot: 1,577 matched holdout games across 2024–2026.
+Current production tracks six models: Power Index, scoring calibration, scoring ridge, opponent-adjusted EPA ridge, gradient boosting and a learned ensemble. Forecasts are timestamped before kickoff; grading uses verified final scores and preserves the original forecast.
 
-| Model | Margin MAE | Brier score | Winner accuracy |
-| --- | ---: | ---: | ---: |
-| Production Power Index | 12.884 | 0.1961 | 69.56% |
-| Adjusted + passing ridge challenger | 12.625 | 0.1934 | 70.83% |
+Verified December 12, 2026: 138 ranked FBS teams, 942 scheduled or completed games, 40 announced postseason matchups, 240 distinct upcoming game/model forecasts, and 24 graded prospective results across 10 games.
 
-The advanced challenger is exploratory, not promoted: its multiple-comparison-adjusted p-value for margin improvement is approximately 0.106. Historical replays are distinct from genuinely recorded pregame forecasts.
+A separate five-season experiment evaluated 21 configurations on 3,256 eligible game observations (2022–2026), with tuning on 2024–2025 and retrospective evaluation on 675 games in 2026.
+
+| Candidate | Margin MAE | Winner accuracy |
+| --- | ---: | ---: |
+| Scoring ridge | 12.601 | 69.04% |
+| Compact efficiency ridge | 12.628 | 68.30% |
+| Gradient boosting | 12.745 | 69.04% |
+
+These results do not justify promoting a new champion. The archived Elo benchmark also beat the compact efficiency model on 674 matched games. [Training code](ml/multiseason_learning.py) · [Research results](ml/multiseason_report_2026.json).
 
 ## Data engineering and operations
 
@@ -71,11 +76,11 @@ The advanced challenger is exploratory, not promoted: its multiple-comparison-ad
 - CFP: committee rankings and postseason scenarios.
 - CollegeFootballData: archived transfer and recruiting data.
 - Supabase: timestamped predictions, rankings, game outcomes, model evaluations, retraining records and weekly reports.
-- Scheduled workers: three-hour refresh, weekly scoring-calibration retraining and report generation.
+- Scheduled workers: three-hour primary refresh and model learning, hourly independent score reconciliation, weekly calibration and report generation.
 
 ## Current limitations
 
-The reviewed production snapshot contains 902 game records and 124 ranked teams versus 138 teams in the FPI feed. Sun Belt coverage, conference championship scenario completeness, havoc coverage and availability reporting remain incomplete. The live 2027 transfer feed requires credentials and email delivery requires a verified sender. Injury-impact coefficients are not yet fitted. CFP selection is a heuristic, not an official or historically calibrated committee model. Prospective evaluation was still awaiting completed games at the review date.
+The official CFP field is fixed; advancement probabilities assume independent outcomes under the current Power Index. Later-round opponents depend on game results. Availability, havoc coverage and fitted player injury effects remain incomplete. Live transfer and email delivery require provider configuration. Empirical margin intervals use retrospective residuals and are not guaranteed coverage. The archived Elo benchmark is not a timestamped FPI or market spread comparison.
 
 ## Repository and deployment
 
