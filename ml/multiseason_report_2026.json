@@ -1,0 +1,244 @@
+{
+  "coverage": {
+    "2022": {
+      "finals": 854,
+      "advanced_matched": 815,
+      "eligible": 621
+    },
+    "2023": {
+      "finals": 868,
+      "advanced_matched": 860,
+      "eligible": 643
+    },
+    "2024": {
+      "finals": 873,
+      "advanced_matched": 855,
+      "eligible": 654
+    },
+    "2025": {
+      "finals": 888,
+      "advanced_matched": 887,
+      "eligible": 663
+    },
+    "2026": {
+      "finals": 901,
+      "advanced_matched": 901,
+      "eligible": 675
+    }
+  },
+  "total_eligible": 3256,
+  "configs": 21,
+  "tuning_seasons": [
+    2024,
+    2025
+  ],
+  "evaluation_season": 2026,
+  "top_tuning": [
+    {
+      "name": "compact-ridge-0.01",
+      "mae": 12.80976744434567,
+      "config": {
+        "name": "compact-ridge-0.01",
+        "kind": "ridge",
+        "ix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          20
+        ],
+        "alpha": 0.01
+      }
+    },
+    {
+      "name": "compact-ridge-0.001",
+      "mae": 12.813000567824167,
+      "config": {
+        "name": "compact-ridge-0.001",
+        "kind": "ridge",
+        "ix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          20
+        ],
+        "alpha": 0.001
+      }
+    },
+    {
+      "name": "compact-ridge-0.05",
+      "mae": 12.823650504337223,
+      "config": {
+        "name": "compact-ridge-0.05",
+        "kind": "ridge",
+        "ix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          20
+        ],
+        "alpha": 0.05
+      }
+    },
+    {
+      "name": "full-ridge-0.05",
+      "mae": 12.84073745873963,
+      "config": {
+        "name": "full-ridge-0.05",
+        "kind": "ridge",
+        "ix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "alpha": 0.05
+      }
+    },
+    {
+      "name": "full-ridge-0.01",
+      "mae": 12.845429886989992,
+      "config": {
+        "name": "full-ridge-0.01",
+        "kind": "ridge",
+        "ix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "alpha": 0.01
+      }
+    },
+    {
+      "name": "full-ridge-0.001",
+      "mae": 12.849910022007421,
+      "config": {
+        "name": "full-ridge-0.001",
+        "kind": "ridge",
+        "ix": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "alpha": 0.001
+      }
+    }
+  ],
+  "models": [
+    {
+      "name": "score-ridge-0.01",
+      "n": 675,
+      "mae": 12.601216066927519,
+      "rmse": 16.096965685582298,
+      "brier": 0.20557686859978633,
+      "accuracy": 0.6903703703703704,
+      "logloss": 0.5995592917810096,
+      "calibration_slope": 0.11144183135154302,
+      "fit": "expanding through prior week"
+    },
+    {
+      "name": "compact-ridge-0.01",
+      "n": 675,
+      "mae": 12.628349700650196,
+      "rmse": 16.10202807710834,
+      "brier": 0.20694563263268484,
+      "accuracy": 0.682962962962963,
+      "logloss": 0.6037236032399672,
+      "calibration_slope": 0.11511802142484852,
+      "fit": "expanding through prior week"
+    },
+    {
+      "name": "boost-3-140",
+      "n": 675,
+      "mae": 12.744554828381661,
+      "rmse": 16.249686796641406,
+      "brier": 0.2061724543179322,
+      "accuracy": 0.6903703703703704,
+      "logloss": 0.6003806336069624,
+      "calibration_slope": 0.1199599780955825,
+      "fit": "fixed 2022-25"
+    }
+  ],
+  "benchmark": {
+    "n": 674,
+    "elo_accuracy": 0.7032640949554896,
+    "elo_brier": 0.20396200158395233,
+    "ml_accuracy": 0.6824925816023739,
+    "ml_brier": 0.2072208651610144,
+    "note": "Provider archived pregame Elo; 400-point logistic conversion; not a market or FPI forecast."
+  },
+  "method": "2022-23 initial training, 2024-25 season-held-out tuning, 2026 retrospective evaluation. Prior-week features only. Ridge expands through prior weeks; boosting frozen after 2025. Exploratory research, not prospective evidence."
+}
