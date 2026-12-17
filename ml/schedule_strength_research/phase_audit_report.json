@@ -1,0 +1,2166 @@
+{
+  "phase_matched": {
+    "n": 213,
+    "mae": 11.612606568647257,
+    "rmse": 15.308130013766924,
+    "accuracy": 0.7323943661971831,
+    "bias": -0.731813275116389,
+    "brier": 0.18575863884798074
+  },
+  "prior_matched": {
+    "n": 213,
+    "mae": 11.690820875525617,
+    "rmse": 15.484358526566634,
+    "accuracy": 0.7230046948356808,
+    "bias": -0.5806183887803048,
+    "brier": 0.18713262137283249
+  },
+  "deployed_matched": {
+    "n": 213,
+    "mae": 12.146645892504775,
+    "rmse": 15.905810720119044,
+    "accuracy": 0.7323943661971831,
+    "bias": -0.48580299167888485
+  },
+  "delta_vs_deployed": -0.5340393238575204,
+  "week_block_ci95_vs_deployed": [
+    -0.9372985633297354,
+    0.10779892788783392
+  ],
+  "loss_prior": {
+    "n": 213,
+    "mae": 11.690820875525617,
+    "rmse": 15.484358526566634,
+    "median_absolute_error": 9.210478606348993,
+    "p90_absolute_error": 25.891067079082493,
+    "bias": -0.5806183887803048,
+    "favorite_bias": 0.5282259555214354,
+    "pct_over_14": 0.3286384976525822,
+    "pct_over_21": 0.1784037558685446,
+    "top_decile_mae_loss_share": 0.2912152419157899,
+    "top_decile_squared_loss_share": 0.4869925135065829
+  },
+  "loss_phase": {
+    "n": 213,
+    "mae": 11.612606568647257,
+    "rmse": 15.308130013766924,
+    "median_absolute_error": 9.440441420020765,
+    "p90_absolute_error": 26.41726007507887,
+    "bias": -0.731813275116389,
+    "favorite_bias": 0.5984534524242832,
+    "pct_over_14": 0.3333333333333333,
+    "pct_over_21": 0.17370892018779344,
+    "top_decile_mae_loss_share": 0.2899562403610444,
+    "top_decile_squared_loss_share": 0.48780130975039204
+  },
+  "loss_deployed": {
+    "n": 213,
+    "mae": 12.146645892504775,
+    "rmse": 15.905810720119044,
+    "median_absolute_error": 9.788890751823729,
+    "p90_absolute_error": 27.33997873079758,
+    "bias": -0.48580299167888485,
+    "favorite_bias": -1.687428901716159,
+    "pct_over_14": 0.3568075117370892,
+    "pct_over_21": 0.16901408450704225,
+    "top_decile_mae_loss_share": 0.2886156723779589,
+    "top_decile_squared_loss_share": 0.493522962275943
+  },
+  "slices": {
+    "forecast_0_7": {
+      "n": 102,
+      "mae": 11.423979612145787,
+      "rmse": 14.940069420209365,
+      "median_absolute_error": 8.99239337244832,
+      "p90_absolute_error": 26.428943800755224,
+      "bias": -0.7523159531671899,
+      "favorite_bias": 1.4424520948329795,
+      "pct_over_14": 0.3333333333333333,
+      "pct_over_21": 0.16666666666666666,
+      "top_decile_mae_loss_share": 0.30147427871463517,
+      "top_decile_squared_loss_share": 0.5013372687915406,
+      "old_mae": 11.413108792020404,
+      "delta": 0.010870820125382995,
+      "share_of_mae_loss": 0.4710947616959887
+    },
+    "forecast_7_14": {
+      "n": 70,
+      "mae": 10.839751088922402,
+      "rmse": 15.11388884989451,
+      "median_absolute_error": 8.419499878216676,
+      "p90_absolute_error": 24.046864880026924,
+      "bias": -0.9089347050089964,
+      "favorite_bias": 0.05233611229333075,
+      "pct_over_14": 0.2571428571428571,
+      "pct_over_21": 0.15714285714285714,
+      "top_decile_mae_loss_share": 0.31415722913177496,
+      "top_decile_squared_loss_share": 0.553215896108859,
+      "old_mae": 10.79170014493031,
+      "delta": 0.048050943992089375,
+      "share_of_mae_loss": 0.3067665723223047
+    },
+    "forecast_14_21": {
+      "n": 28,
+      "mae": 14.113531160397898,
+      "rmse": 17.14675242333413,
+      "median_absolute_error": 13.100940317806085,
+      "p90_absolute_error": 28.07264786716821,
+      "bias": -0.8984580812363269,
+      "favorite_bias": -0.45195678502387715,
+      "pct_over_14": 0.4642857142857143,
+      "pct_over_21": 0.25,
+      "top_decile_mae_loss_share": 0.24374819103754614,
+      "top_decile_squared_loss_share": 0.37986700273350715,
+      "old_mae": 14.585729744563105,
+      "delta": -0.47219858416520283,
+      "share_of_mae_loss": 0.15976601462237863
+    },
+    "forecast_21_plus": {
+      "n": 13,
+      "mae": 11.867525382098922,
+      "rmse": 14.999510893107304,
+      "median_absolute_error": 11.600193936392909,
+      "p90_absolute_error": 23.71244372626703,
+      "bias": 0.741711942193034,
+      "favorite_bias": -0.8206358604966357,
+      "pct_over_14": 0.46153846153846156,
+      "pct_over_21": 0.15384615384615385,
+      "top_decile_mae_loss_share": 0.348980343704188,
+      "top_decile_squared_loss_share": 0.49930572067698936,
+      "old_mae": 12.476023592922022,
+      "delta": -0.6084982108231022,
+      "share_of_mae_loss": 0.062372651359327944
+    },
+    "actual_0_7": {
+      "n": 65,
+      "mae": 7.563642333941702,
+      "rmse": 9.635411230529607,
+      "median_absolute_error": 6.145539047496678,
+      "p90_absolute_error": 16.89538716733782,
+      "bias": 1.4698647561951568,
+      "favorite_bias": 6.895707253573463,
+      "pct_over_14": 0.15384615384615385,
+      "pct_over_21": 0.03076923076923077,
+      "top_decile_mae_loss_share": 0.28698045849044984,
+      "top_decile_squared_loss_share": 0.47457469059511137,
+      "old_mae": 7.268023577583784,
+      "delta": 0.2956187563579179,
+      "share_of_mae_loss": 0.19876276271260931
+    },
+    "actual_7_14": {
+      "n": 45,
+      "mae": 6.508932166433743,
+      "rmse": 9.221774982559376,
+      "median_absolute_error": 3.9604444304978714,
+      "p90_absolute_error": 16.354963767379637,
+      "bias": 1.5207921773567858,
+      "favorite_bias": 3.37801573988743,
+      "pct_over_14": 0.17777777777777778,
+      "pct_over_21": 0.06666666666666667,
+      "top_decile_mae_loss_share": 0.35194047470810097,
+      "top_decile_squared_loss_share": 0.5665945473326487,
+      "old_mae": 6.454240704494841,
+      "delta": 0.054691461938903195,
+      "share_of_mae_loss": 0.11841669705301014
+    },
+    "actual_14_28": {
+      "n": 70,
+      "mae": 12.863254040684309,
+      "rmse": 15.560792726390108,
+      "median_absolute_error": 11.102321298402824,
+      "p90_absolute_error": 26.573941239517346,
+      "bias": -1.142227066683176,
+      "favorite_bias": -1.5020367758522646,
+      "pct_over_14": 0.38571428571428573,
+      "pct_over_21": 0.18571428571428572,
+      "top_decile_mae_loss_share": 0.23287314267132012,
+      "top_decile_squared_loss_share": 0.37367775013841503,
+      "old_mae": 13.036906700043753,
+      "delta": -0.17365265935944424,
+      "share_of_mae_loss": 0.3640320076172563
+    },
+    "actual_28_plus": {
+      "n": 33,
+      "mae": 23.894506578128325,
+      "rmse": 26.459213448400746,
+      "median_absolute_error": 23.83633001551827,
+      "p90_absolute_error": 36.63829034664082,
+      "bias": -7.269611820173001,
+      "favorite_bias": -11.139955154581173,
+      "pct_over_14": 0.7878787878787878,
+      "pct_over_21": 0.5757575757575758,
+      "top_decile_mae_loss_share": 0.21771659389695175,
+      "top_decile_squared_loss_share": 0.3306157684747319,
+      "old_mae": 24.6878488860206,
+      "delta": -0.7933423078922696,
+      "share_of_mae_loss": 0.3187885326171242
+    },
+    "cross_conference": {
+      "n": 11,
+      "mae": 10.910083141409276,
+      "rmse": 14.651747688747419,
+      "median_absolute_error": 8.802540361621148,
+      "p90_absolute_error": 29.26570087967292,
+      "bias": -3.1365561322993454,
+      "favorite_bias": 0.6353291564376439,
+      "pct_over_14": 0.2727272727272727,
+      "pct_over_21": 0.18181818181818182,
+      "top_decile_mae_loss_share": 0.4931996498776005,
+      "top_decile_squared_loss_share": 0.7418893308562025,
+      "old_mae": 11.975798117233394,
+      "delta": -1.0657149758241184,
+      "share_of_mae_loss": 0.04851895398367785
+    },
+    "conference_game": {
+      "n": 202,
+      "mae": 11.650862794882988,
+      "rmse": 15.343067430017289,
+      "median_absolute_error": 9.51100760696976,
+      "p90_absolute_error": 25.893914709471876,
+      "bias": -0.6008619314084059,
+      "favorite_bias": 0.5964453695324666,
+      "pct_over_14": 0.33663366336633666,
+      "pct_over_21": 0.17326732673267325,
+      "top_decile_mae_loss_share": 0.29061494788009856,
+      "top_decile_squared_loss_share": 0.4893356998963089,
+      "old_mae": 11.675302312858362,
+      "delta": -0.024439517975373165,
+      "share_of_mae_loss": 0.9514810460163221
+    }
+  },
+  "learning_windows": [
+    {
+      "previous_seasons": 1,
+      "historical_late_mae": 12.387277486324322,
+      "matched_2026_mae": 11.674464093215228,
+      "mean_train_games": 1245.6666666666667
+    },
+    {
+      "previous_seasons": 2,
+      "historical_late_mae": 12.358220452179271,
+      "matched_2026_mae": 11.590129775895306,
+      "mean_train_games": 1747.1666666666667
+    },
+    {
+      "previous_seasons": 3,
+      "historical_late_mae": 12.35056930521096,
+      "matched_2026_mae": 11.584916613478377,
+      "mean_train_games": 2073.6666666666665
+    },
+    {
+      "previous_seasons": 4,
+      "historical_late_mae": 12.35056930521096,
+      "matched_2026_mae": 11.612606568647257,
+      "mean_train_games": 2228.9166666666665
+    }
+  ],
+  "ablations": [
+    {
+      "removed_family": "score",
+      "n_removed": 1,
+      "features": [
+        "scoring margin gap"
+      ],
+      "historical_late_mae": 12.349103349425285,
+      "historical_delta": -0.001465955785672816,
+      "matched_2026_mae": 11.610019625181987
+    },
+    {
+      "removed_family": "venue",
+      "n_removed": 1,
+      "features": [
+        "home venue"
+      ],
+      "historical_late_mae": 12.504183742477375,
+      "historical_delta": 0.15361443726641447,
+      "matched_2026_mae": 12.081045689373079
+    },
+    {
+      "removed_family": "epa",
+      "n_removed": 1,
+      "features": [
+        "net adjusted EPA"
+      ],
+      "historical_late_mae": 12.344715860570929,
+      "historical_delta": -0.005853444640031233,
+      "matched_2026_mae": 11.632673464397367
+    },
+    {
+      "removed_family": "rating",
+      "n_removed": 8,
+      "features": [
+        "hierarchical_rating_gap",
+        "conference_strength_gap",
+        "opponent_rating_sos_gap",
+        "prior_year_rating_gap",
+        "robust capped rating",
+        "prior-shrunk rating",
+        "prior-shrunk recent rating",
+        "prior-adjusted rating recency"
+      ],
+      "historical_late_mae": 12.710407675802564,
+      "historical_delta": 0.359838370591607,
+      "matched_2026_mae": 11.9687813039399
+    },
+    {
+      "removed_family": "scoring_adjusted",
+      "n_removed": 4,
+      "features": [
+        "adjusted scoring offense gap",
+        "adjusted scoring defense gap",
+        "opponent-adjusted recent residual",
+        "rest-day gap"
+      ],
+      "historical_late_mae": 12.38709132235497,
+      "historical_delta": 0.03652201714400935,
+      "matched_2026_mae": 11.686170619137231
+    },
+    {
+      "removed_family": "interaction",
+      "n_removed": 4,
+      "features": [
+        "early prior interaction",
+        "cross-conference rating interaction",
+        "early season rating interaction",
+        "postseason rating interaction"
+      ],
+      "historical_late_mae": 12.389950715261408,
+      "historical_delta": 0.03938141005044897,
+      "matched_2026_mae": 11.552663955594632
+    }
+  ],
+  "historical_selected_window": 3,
+  "bootstrap_phase_late": {
+    "mean_prediction_sd": 0.881351324666604,
+    "median_prediction_sd": 0.8250857334927322,
+    "p90_prediction_sd": 1.3200169881091173
+  },
+  "late_coefficients": [
+    {
+      "feature": "home venue",
+      "coefficient": 2.7316698608548955,
+      "rms_effect_points": 2.6473967688191054,
+      "bootstrap_sign_agreement": 1.0
+    },
+    {
+      "feature": "hierarchical_rating_gap",
+      "coefficient": 0.3289564389527958,
+      "rms_effect_points": 3.005505486537248,
+      "bootstrap_sign_agreement": 1.0
+    },
+    {
+      "feature": "conference_strength_gap",
+      "coefficient": -0.07602409442514228,
+      "rms_effect_points": -0.3919204396352702,
+      "bootstrap_sign_agreement": 0.75
+    },
+    {
+      "feature": "opponent_rating_sos_gap",
+      "coefficient": 0.08627743427119432,
+      "rms_effect_points": 0.5003848953808482,
+      "bootstrap_sign_agreement": 0.95
+    },
+    {
+      "feature": "prior_year_rating_gap",
+      "coefficient": 0.10360199556238492,
+      "rms_effect_points": 0.9712950791800625,
+      "bootstrap_sign_agreement": 0.9166666666666666
+    },
+    {
+      "feature": "robust capped rating",
+      "coefficient": 0.0,
+      "rms_effect_points": 0.0,
+      "bootstrap_sign_agreement": 0.8166666666666667
+    },
+    {
+      "feature": "prior-shrunk rating",
+      "coefficient": 0.38558254648711404,
+      "rms_effect_points": 3.6458869231909374,
+      "bootstrap_sign_agreement": 1.0
+    },
+    {
+      "feature": "prior-shrunk recent rating",
+      "coefficient": 0.252155926331201,
+      "rms_effect_points": 2.552810135080304,
+      "bootstrap_sign_agreement": 1.0
+    },
+    {
+      "feature": "adjusted scoring offense gap",
+      "coefficient": 0.06879878554004025,
+      "rms_effect_points": 0.37189398687996394,
+      "bootstrap_sign_agreement": 0.8666666666666667
+    },
+    {
+      "feature": "adjusted scoring defense gap",
+      "coefficient": 0.027813738799510847,
+      "rms_effect_points": 0.13615583185385957,
+      "bootstrap_sign_agreement": 0.5666666666666667
+    },
+    {
+      "feature": "opponent-adjusted recent residual",
+      "coefficient": 0.07447369140298161,
+      "rms_effect_points": 0.7619248742732865,
+      "bootstrap_sign_agreement": 0.85
+    },
+    {
+      "feature": "rest-day gap",
+      "coefficient": 0.1948685518795475,
+      "rms_effect_points": 0.5857013471076905,
+      "bootstrap_sign_agreement": 0.95
+    },
+    {
+      "feature": "scoring margin gap",
+      "coefficient": 0.01128896760497202,
+      "rms_effect_points": 0.18851300774783314,
+      "bootstrap_sign_agreement": 0.7333333333333333
+    },
+    {
+      "feature": "net adjusted EPA",
+      "coefficient": 14.01139396736856,
+      "rms_effect_points": 1.3639518342855999,
+      "bootstrap_sign_agreement": 0.9833333333333333
+    },
+    {
+      "feature": "prior-adjusted rating recency",
+      "coefficient": -0.6689299269937549,
+      "rms_effect_points": -1.0837105566318006,
+      "bootstrap_sign_agreement": 1.0
+    },
+    {
+      "feature": "early prior interaction",
+      "coefficient": 0.17362385337287412,
+      "rms_effect_points": 0.7978186538022084,
+      "bootstrap_sign_agreement": 1.0
+    },
+    {
+      "feature": "cross-conference rating interaction",
+      "coefficient": -0.029959927141251355,
+      "rms_effect_points": -0.18055639549962252,
+      "bootstrap_sign_agreement": 0.7166666666666667
+    },
+    {
+      "feature": "early season rating interaction",
+      "coefficient": -0.03294965623161274,
+      "rms_effect_points": -0.14816942291898622,
+      "bootstrap_sign_agreement": 0.7166666666666667
+    },
+    {
+      "feature": "postseason rating interaction",
+      "coefficient": -0.10008899195122398,
+      "rms_effect_points": -0.12341778896773506,
+      "bootstrap_sign_agreement": 0.7833333333333333
+    }
+  ],
+  "selected_late_convergence_warnings": 0,
+  "forecast_pairs": [
+    {
+      "game_id": "401856748",
+      "week": 12,
+      "actual_home_margin": 7.0,
+      "deployed": 10.2770736512825,
+      "prior_challenger": 9.287268834539608,
+      "phase_challenger": 9.73421921125315
+    },
+    {
+      "game_id": "401856751",
+      "week": 12,
+      "actual_home_margin": 14.0,
+      "deployed": 3.11426577693455,
+      "prior_challenger": 6.364991624347575,
+      "phase_challenger": 6.208698890554933
+    },
+    {
+      "game_id": "401856752",
+      "week": 12,
+      "actual_home_margin": 21.0,
+      "deployed": 7.93234228617689,
+      "prior_challenger": 3.887174161523372,
+      "phase_challenger": 4.5710085530088325
+    },
+    {
+      "game_id": "401856753",
+      "week": 12,
+      "actual_home_margin": -28.0,
+      "deployed": -9.49459073113919,
+      "prior_challenger": -14.077604027938612,
+      "phase_challenger": -15.698421907634337
+    },
+    {
+      "game_id": "401856754",
+      "week": 12,
+      "actual_home_margin": 14.0,
+      "deployed": 2.76316170037271,
+      "prior_challenger": 4.427022632652037,
+      "phase_challenger": 3.7809145535156823
+    },
+    {
+      "game_id": "401856755",
+      "week": 12,
+      "actual_home_margin": 42.0,
+      "deployed": 14.7117032658001,
+      "prior_challenger": 16.379166994516233,
+      "phase_challenger": 18.464945506874116
+    },
+    {
+      "game_id": "401856756",
+      "week": 13,
+      "actual_home_margin": -10.0,
+      "deployed": -12.714184741962,
+      "prior_challenger": -9.99682632793941,
+      "phase_challenger": -12.891984088406023
+    },
+    {
+      "game_id": "401856757",
+      "week": 13,
+      "actual_home_margin": -7.0,
+      "deployed": 11.6980109013893,
+      "prior_challenger": 13.515221076862574,
+      "phase_challenger": 15.865889728158537
+    },
+    {
+      "game_id": "401856758",
+      "week": 13,
+      "actual_home_margin": -15.0,
+      "deployed": -7.36206191632531,
+      "prior_challenger": -9.621485390580647,
+      "phase_challenger": -12.090382918146458
+    },
+    {
+      "game_id": "401856759",
+      "week": 13,
+      "actual_home_margin": -16.0,
+      "deployed": -0.432668591289077,
+      "prior_challenger": -2.1891101069270134,
+      "phase_challenger": -5.333136799091751
+    },
+    {
+      "game_id": "401856760",
+      "week": 13,
+      "actual_home_margin": 63.0,
+      "deployed": 25.682924955165,
+      "prior_challenger": 31.13831743654384,
+      "phase_challenger": 33.73429912032708
+    },
+    {
+      "game_id": "401856761",
+      "week": 13,
+      "actual_home_margin": 3.0,
+      "deployed": -8.21098977916816,
+      "prior_challenger": -6.531311145911046,
+      "phase_challenger": -5.802540361621147
+    },
+    {
+      "game_id": "401856762",
+      "week": 13,
+      "actual_home_margin": 24.0,
+      "deployed": 11.2334237386992,
+      "prior_challenger": 17.100456535665284,
+      "phase_challenger": 17.75478347125286
+    },
+    {
+      "game_id": "401856763",
+      "week": 13,
+      "actual_home_margin": -3.0,
+      "deployed": -0.990778801186638,
+      "prior_challenger": 1.3524719427340728,
+      "phase_challenger": 0.5234075850553735
+    },
+    {
+      "game_id": "401856764",
+      "week": 13,
+      "actual_home_margin": 4.0,
+      "deployed": 5.1589425476124,
+      "prior_challenger": 0.5653596217107009,
+      "phase_challenger": -0.47496663926529453
+    },
+    {
+      "game_id": "401856765",
+      "week": 13,
+      "actual_home_margin": -14.0,
+      "deployed": -11.0155803770965,
+      "prior_challenger": -12.784799214510075,
+      "phase_challenger": -15.17893183676635
+    },
+    {
+      "game_id": "401856857",
+      "week": 11,
+      "actual_home_margin": -13.0,
+      "deployed": 4.4362806865694,
+      "prior_challenger": 5.262269893162406,
+      "phase_challenger": 2.9390771935363222
+    },
+    {
+      "game_id": "401856858",
+      "week": 11,
+      "actual_home_margin": 21.0,
+      "deployed": 3.31700696427014,
+      "prior_challenger": 3.1187210886347843,
+      "phase_challenger": 3.7760733895252914
+    },
+    {
+      "game_id": "401856859",
+      "week": 11,
+      "actual_home_margin": 28.0,
+      "deployed": 1.15183992335907,
+      "prior_challenger": 3.402593229110612,
+      "phase_challenger": 2.535960850724284
+    },
+    {
+      "game_id": "401856860",
+      "week": 11,
+      "actual_home_margin": 10.0,
+      "deployed": -7.74849875546682,
+      "prior_challenger": -12.95265805705062,
+      "phase_challenger": -12.8035351005672
+    },
+    {
+      "game_id": "401856861",
+      "week": 11,
+      "actual_home_margin": -23.0,
+      "deployed": 1.38242155331418,
+      "prior_challenger": 0.7518383451517079,
+      "phase_challenger": 0.9196585070119959
+    },
+    {
+      "game_id": "401856862",
+      "week": 11,
+      "actual_home_margin": 10.0,
+      "deployed": 10.2606121005857,
+      "prior_challenger": 9.99338679273667,
+      "phase_challenger": 9.827216942505373
+    },
+    {
+      "game_id": "401856863",
+      "week": 11,
+      "actual_home_margin": -25.0,
+      "deployed": 7.4007107566313,
+      "prior_challenger": 0.9586255974821672,
+      "phase_challenger": 1.536155428697386
+    },
+    {
+      "game_id": "401856864",
+      "week": 11,
+      "actual_home_margin": -1.0,
+      "deployed": 0.558010860590094,
+      "prior_challenger": -3.521761471771239,
+      "phase_challenger": -4.385409709493606
+    },
+    {
+      "game_id": "401856865",
+      "week": 12,
+      "actual_home_margin": -7.0,
+      "deployed": -5.05443087914272,
+      "prior_challenger": -8.34763359299495,
+      "phase_challenger": -8.912999606056195
+    },
+    {
+      "game_id": "401856866",
+      "week": 12,
+      "actual_home_margin": -2.0,
+      "deployed": -2.37687234456965,
+      "prior_challenger": -3.839887426189073,
+      "phase_challenger": -4.885560101451449
+    },
+    {
+      "game_id": "401856867",
+      "week": 12,
+      "actual_home_margin": 7.0,
+      "deployed": 2.15458578396243,
+      "prior_challenger": 5.28513241024985,
+      "phase_challenger": 3.8353567748638424
+    },
+    {
+      "game_id": "401856868",
+      "week": 12,
+      "actual_home_margin": -3.0,
+      "deployed": -4.61147808143075,
+      "prior_challenger": -5.865763196651409,
+      "phase_challenger": -5.999398587926121
+    },
+    {
+      "game_id": "401856869",
+      "week": 12,
+      "actual_home_margin": 31.0,
+      "deployed": 0.509377907916501,
+      "prior_challenger": -1.219431168397479,
+      "phase_challenger": -2.118229544421901
+    },
+    {
+      "game_id": "401856870",
+      "week": 12,
+      "actual_home_margin": -3.0,
+      "deployed": -1.76691411848502,
+      "prior_challenger": -1.5882980178415114,
+      "phase_challenger": -1.1238140227871032
+    },
+    {
+      "game_id": "401856871",
+      "week": 12,
+      "actual_home_margin": -10.0,
+      "deployed": 0.51198011919414,
+      "prior_challenger": -3.654944321151795,
+      "phase_challenger": -3.2297643784717938
+    },
+    {
+      "game_id": "401856872",
+      "week": 12,
+      "actual_home_margin": -21.0,
+      "deployed": -3.10889139940043,
+      "prior_challenger": -7.494856531146965,
+      "phase_challenger": -9.101795095988892
+    },
+    {
+      "game_id": "401856873",
+      "week": 13,
+      "actual_home_margin": 21.0,
+      "deployed": 8.38873404196792,
+      "prior_challenger": 10.672723945122291,
+      "phase_challenger": 10.23696015177815
+    },
+    {
+      "game_id": "401856874",
+      "week": 13,
+      "actual_home_margin": 3.0,
+      "deployed": 6.20679431612654,
+      "prior_challenger": 3.863275952502697,
+      "phase_challenger": 3.8788841470053423
+    },
+    {
+      "game_id": "401856875",
+      "week": 13,
+      "actual_home_margin": 19.0,
+      "deployed": -1.71395368412943,
+      "prior_challenger": -4.096427594562654,
+      "phase_challenger": -2.5472951846510394
+    },
+    {
+      "game_id": "401856876",
+      "week": 13,
+      "actual_home_margin": 32.0,
+      "deployed": 13.7022619399014,
+      "prior_challenger": 14.820786429534625,
+      "phase_challenger": 16.01305720534796
+    },
+    {
+      "game_id": "401856877",
+      "week": 13,
+      "actual_home_margin": 2.0,
+      "deployed": 7.67194541198126,
+      "prior_challenger": 4.251262594902614,
+      "phase_challenger": 5.196680039087415
+    },
+    {
+      "game_id": "401856878",
+      "week": 13,
+      "actual_home_margin": 18.0,
+      "deployed": 5.55201042225266,
+      "prior_challenger": 5.354467044307021,
+      "phase_challenger": 5.335952279365254
+    },
+    {
+      "game_id": "401856879",
+      "week": 13,
+      "actual_home_margin": 21.0,
+      "deployed": 12.4367279926731,
+      "prior_challenger": 13.609652680440128,
+      "phase_challenger": 13.059549832161279
+    },
+    {
+      "game_id": "401856880",
+      "week": 13,
+      "actual_home_margin": 24.0,
+      "deployed": 17.495399623596,
+      "prior_challenger": 21.421119607955838,
+      "phase_challenger": 23.00764628647132
+    },
+    {
+      "game_id": "401856882",
+      "week": 11,
+      "actual_home_margin": 28.0,
+      "deployed": -6.85656398321315,
+      "prior_challenger": -8.281007035323919,
+      "phase_challenger": -8.616054676122792
+    },
+    {
+      "game_id": "401856883",
+      "week": 11,
+      "actual_home_margin": 27.0,
+      "deployed": 14.2227929492497,
+      "prior_challenger": 15.564850448108876,
+      "phase_challenger": 15.546925995084417
+    },
+    {
+      "game_id": "401856884",
+      "week": 11,
+      "actual_home_margin": -7.0,
+      "deployed": 5.82570047263389,
+      "prior_challenger": 2.8860910842766074,
+      "phase_challenger": 3.900510638911268
+    },
+    {
+      "game_id": "401856885",
+      "week": 11,
+      "actual_home_margin": -1.0,
+      "deployed": 3.04908624076366,
+      "prior_challenger": 1.7049482361851238,
+      "phase_challenger": 2.1064444833421354
+    },
+    {
+      "game_id": "401856886",
+      "week": 11,
+      "actual_home_margin": -32.0,
+      "deployed": 2.57694560992109,
+      "prior_challenger": 1.0081243104248327,
+      "phase_challenger": 0.616436873691667
+    },
+    {
+      "game_id": "401856887",
+      "week": 11,
+      "actual_home_margin": 7.0,
+      "deployed": 2.2724077882644,
+      "prior_challenger": -1.8089242206408225,
+      "phase_challenger": -3.6591823575348705
+    },
+    {
+      "game_id": "401856888",
+      "week": 11,
+      "actual_home_margin": -15.0,
+      "deployed": -2.90464518839544,
+      "prior_challenger": -2.826135215101691,
+      "phase_challenger": -4.558136885434589
+    },
+    {
+      "game_id": "401856889",
+      "week": 11,
+      "actual_home_margin": -15.0,
+      "deployed": -12.8442140822291,
+      "prior_challenger": -17.832960548577354,
+      "phase_challenger": -20.378427813560833
+    },
+    {
+      "game_id": "401858293",
+      "week": 11,
+      "actual_home_margin": -6.0,
+      "deployed": 6.5022535424122,
+      "prior_challenger": 5.497041763142431,
+      "phase_challenger": 5.690299441930399
+    },
+    {
+      "game_id": "401858294",
+      "week": 11,
+      "actual_home_margin": 34.0,
+      "deployed": 20.4519880738182,
+      "prior_challenger": 29.82746388659985,
+      "phase_challenger": 29.86391230185756
+    },
+    {
+      "game_id": "401858295",
+      "week": 11,
+      "actual_home_margin": 29.0,
+      "deployed": 12.6090369404289,
+      "prior_challenger": 13.657787122868696,
+      "phase_challenger": 13.955973907514439
+    },
+    {
+      "game_id": "401858296",
+      "week": 11,
+      "actual_home_margin": 11.0,
+      "deployed": 7.35013401966722,
+      "prior_challenger": 11.302661888781262,
+      "phase_challenger": 12.027845139349012
+    },
+    {
+      "game_id": "401858297",
+      "week": 11,
+      "actual_home_margin": -14.0,
+      "deployed": 13.5222437449475,
+      "prior_challenger": 12.939372693111647,
+      "phase_challenger": 13.91848559718303
+    },
+    {
+      "game_id": "401858298",
+      "week": 11,
+      "actual_home_margin": -2.0,
+      "deployed": -1.93646337762236,
+      "prior_challenger": -3.7026353181717653,
+      "phase_challenger": -4.970858799418278
+    },
+    {
+      "game_id": "401858299",
+      "week": 11,
+      "actual_home_margin": -18.0,
+      "deployed": 12.0389060236442,
+      "prior_challenger": 14.208494093905202,
+      "phase_challenger": 13.171207970993203
+    },
+    {
+      "game_id": "401858300",
+      "week": 11,
+      "actual_home_margin": -3.0,
+      "deployed": 0.145555193714225,
+      "prior_challenger": 2.238895777686956,
+      "phase_challenger": 1.6464137286447211
+    },
+    {
+      "game_id": "401858301",
+      "week": 11,
+      "actual_home_margin": -42.0,
+      "deployed": -6.60475654928343,
+      "prior_challenger": -5.702706538901045,
+      "phase_challenger": -6.1042843642407085
+    },
+    {
+      "game_id": "401858302",
+      "week": 12,
+      "actual_home_margin": 8.0,
+      "deployed": 17.8022185770213,
+      "prior_challenger": 25.741103404788326,
+      "phase_challenger": 25.45949933875938
+    },
+    {
+      "game_id": "401858303",
+      "week": 12,
+      "actual_home_margin": -10.0,
+      "deployed": 13.032731749827,
+      "prior_challenger": 13.42776471147096,
+      "phase_challenger": 13.322904791628073
+    },
+    {
+      "game_id": "401858304",
+      "week": 12,
+      "actual_home_margin": -18.0,
+      "deployed": 9.25230410013689,
+      "prior_challenger": 8.07589686570648,
+      "phase_challenger": 8.914013536897004
+    },
+    {
+      "game_id": "401858305",
+      "week": 12,
+      "actual_home_margin": 17.0,
+      "deployed": 0.0848748231477373,
+      "prior_challenger": 1.6936926055838568,
+      "phase_challenger": 0.43532419784932563
+    },
+    {
+      "game_id": "401858306",
+      "week": 12,
+      "actual_home_margin": 32.0,
+      "deployed": 9.16998320723021,
+      "prior_challenger": 9.433248682459785,
+      "phase_challenger": 11.182513591890855
+    },
+    {
+      "game_id": "401858307",
+      "week": 12,
+      "actual_home_margin": 21.0,
+      "deployed": 15.3360857015634,
+      "prior_challenger": 20.43297143040913,
+      "phase_challenger": 20.346419733895708
+    },
+    {
+      "game_id": "401858308",
+      "week": 12,
+      "actual_home_margin": -16.0,
+      "deployed": -1.67171706381429,
+      "prior_challenger": -1.0609481658887763,
+      "phase_challenger": -1.4975437117862893
+    },
+    {
+      "game_id": "401858309",
+      "week": 12,
+      "actual_home_margin": 12.0,
+      "deployed": -3.57860710652685,
+      "prior_challenger": -3.094474997515692,
+      "phase_challenger": -3.818855780617971
+    },
+    {
+      "game_id": "401858310",
+      "week": 12,
+      "actual_home_margin": -21.0,
+      "deployed": -20.6384848679109,
+      "prior_challenger": -21.954641444276348,
+      "phase_challenger": -22.444933218910055
+    },
+    {
+      "game_id": "401858311",
+      "week": 13,
+      "actual_home_margin": 34.0,
+      "deployed": 20.8664245246975,
+      "prior_challenger": 26.911512890306106,
+      "phase_challenger": 27.620623879698883
+    },
+    {
+      "game_id": "401858312",
+      "week": 13,
+      "actual_home_margin": 24.0,
+      "deployed": 17.2504171834014,
+      "prior_challenger": 13.985908049142996,
+      "phase_challenger": 13.539978505254238
+    },
+    {
+      "game_id": "401858313",
+      "week": 13,
+      "actual_home_margin": 29.0,
+      "deployed": 7.01936254690681,
+      "prior_challenger": 4.643942703663499,
+      "phase_challenger": 6.9064055630252685
+    },
+    {
+      "game_id": "401858314",
+      "week": 13,
+      "actual_home_margin": -35.0,
+      "deployed": -15.2249265588127,
+      "prior_challenger": -22.44629207567086,
+      "phase_challenger": -23.39980606360709
+    },
+    {
+      "game_id": "401858315",
+      "week": 13,
+      "actual_home_margin": 24.0,
+      "deployed": -7.98190214784188,
+      "prior_challenger": -11.074520594523463,
+      "phase_challenger": -11.916537509199676
+    },
+    {
+      "game_id": "401858316",
+      "week": 13,
+      "actual_home_margin": 1.0,
+      "deployed": -1.83168812087663,
+      "prior_challenger": -7.201475948859149,
+      "phase_challenger": -8.930751637714298
+    },
+    {
+      "game_id": "401858317",
+      "week": 13,
+      "actual_home_margin": -24.0,
+      "deployed": -2.05024001631855,
+      "prior_challenger": -3.501181940098491,
+      "phase_challenger": -3.6354559515814
+    },
+    {
+      "game_id": "401858318",
+      "week": 14,
+      "actual_home_margin": -3.0,
+      "deployed": -0.694254127075383,
+      "prior_challenger": -0.7531868866338798,
+      "phase_challenger": -0.33195862881646443
+    },
+    {
+      "game_id": "401858518",
+      "week": 11,
+      "actual_home_margin": 14.0,
+      "deployed": 7.64740054600055,
+      "prior_challenger": 10.788246218389018,
+      "phase_challenger": 11.269423682776415
+    },
+    {
+      "game_id": "401858519",
+      "week": 11,
+      "actual_home_margin": 21.0,
+      "deployed": 15.7527564611823,
+      "prior_challenger": 16.985424067631598,
+      "phase_challenger": 18.43928018748557
+    },
+    {
+      "game_id": "401858520",
+      "week": 11,
+      "actual_home_margin": 3.0,
+      "deployed": -4.96263830038087,
+      "prior_challenger": -6.783697179908134,
+      "phase_challenger": -7.928075215107553
+    },
+    {
+      "game_id": "401858521",
+      "week": 11,
+      "actual_home_margin": -7.0,
+      "deployed": 0.0895510305570981,
+      "prior_challenger": -2.079589522936719,
+      "phase_challenger": -3.0395555695021286
+    },
+    {
+      "game_id": "401858522",
+      "week": 11,
+      "actual_home_margin": 9.0,
+      "deployed": 7.81877564443963,
+      "prior_challenger": 11.743469335960981,
+      "phase_challenger": 11.81884091309531
+    },
+    {
+      "game_id": "401858523",
+      "week": 11,
+      "actual_home_margin": 24.0,
+      "deployed": 9.3023658162263,
+      "prior_challenger": 13.489703136425133,
+      "phase_challenger": 12.617947269142933
+    },
+    {
+      "game_id": "401858524",
+      "week": 11,
+      "actual_home_margin": 28.0,
+      "deployed": 11.3312854844342,
+      "prior_challenger": 9.911854884451019,
+      "phase_challenger": 9.318438815629378
+    },
+    {
+      "game_id": "401858525",
+      "week": 11,
+      "actual_home_margin": -31.0,
+      "deployed": -9.6656178348809,
+      "prior_challenger": -10.110766518408736,
+      "phase_challenger": -11.045017845573978
+    },
+    {
+      "game_id": "401858526",
+      "week": 11,
+      "actual_home_margin": 8.0,
+      "deployed": 12.0138267681634,
+      "prior_challenger": 9.38355603325708,
+      "phase_challenger": 9.810224514031317
+    },
+    {
+      "game_id": "401858527",
+      "week": 12,
+      "actual_home_margin": -17.0,
+      "deployed": -2.93338667574638,
+      "prior_challenger": -4.557194935865521,
+      "phase_challenger": -4.796587587427815
+    },
+    {
+      "game_id": "401858528",
+      "week": 12,
+      "actual_home_margin": 2.0,
+      "deployed": -9.9206891875203,
+      "prior_challenger": -6.279393764825908,
+      "phase_challenger": -7.182246383275492
+    },
+    {
+      "game_id": "401858529",
+      "week": 12,
+      "actual_home_margin": -38.0,
+      "deployed": -7.28384381251821,
+      "prior_challenger": -13.113018874195905,
+      "phase_challenger": -14.163669984481729
+    },
+    {
+      "game_id": "401858530",
+      "week": 12,
+      "actual_home_margin": 3.0,
+      "deployed": -5.00315633044616,
+      "prior_challenger": -5.785073009774324,
+      "phase_challenger": -6.776008729309271
+    },
+    {
+      "game_id": "401858531",
+      "week": 12,
+      "actual_home_margin": 3.0,
+      "deployed": 0.625790211280948,
+      "prior_challenger": -5.018892040981765,
+      "phase_challenger": -5.698925555165836
+    },
+    {
+      "game_id": "401858532",
+      "week": 12,
+      "actual_home_margin": -1.0,
+      "deployed": 20.1776531005432,
+      "prior_challenger": 20.850561149926513,
+      "phase_challenger": 21.192642905095873
+    },
+    {
+      "game_id": "401858533",
+      "week": 12,
+      "actual_home_margin": -32.0,
+      "deployed": -4.09951936399435,
+      "prior_challenger": -3.9463333903813163,
+      "phase_challenger": -4.739444413469202
+    },
+    {
+      "game_id": "401858534",
+      "week": 12,
+      "actual_home_margin": 14.0,
+      "deployed": 10.7756277331776,
+      "prior_challenger": 13.897222020128112,
+      "phase_challenger": 13.827283730687098
+    },
+    {
+      "game_id": "401858535",
+      "week": 12,
+      "actual_home_margin": 3.0,
+      "deployed": -6.64854314277096,
+      "prior_challenger": -8.808770032632035,
+      "phase_challenger": -9.285770170320895
+    },
+    {
+      "game_id": "401858536",
+      "week": 13,
+      "actual_home_margin": 24.0,
+      "deployed": 5.48879160427712,
+      "prior_challenger": 8.0350703238083,
+      "phase_challenger": 7.633662536464133
+    },
+    {
+      "game_id": "401858537",
+      "week": 13,
+      "actual_home_margin": 14.0,
+      "deployed": 5.01329752293559,
+      "prior_challenger": 4.7895213936510075,
+      "phase_challenger": 5.835193490655707
+    },
+    {
+      "game_id": "401858538",
+      "week": 13,
+      "actual_home_margin": 27.0,
+      "deployed": 19.0264883525532,
+      "prior_challenger": 23.915617439926535,
+      "phase_challenger": 25.214670388701208
+    },
+    {
+      "game_id": "401858539",
+      "week": 13,
+      "actual_home_margin": -1.0,
+      "deployed": -3.86556175745113,
+      "prior_challenger": -8.337814124123538,
+      "phase_challenger": -8.199967230086651
+    },
+    {
+      "game_id": "401858540",
+      "week": 13,
+      "actual_home_margin": 45.0,
+      "deployed": 12.9012908097999,
+      "prior_challenger": 15.72296763947588,
+      "phase_challenger": 16.490921929290778
+    },
+    {
+      "game_id": "401858541",
+      "week": 13,
+      "actual_home_margin": -6.0,
+      "deployed": 11.8602202814003,
+      "prior_challenger": 14.171698586887317,
+      "phase_challenger": 14.01678964214275
+    },
+    {
+      "game_id": "401858542",
+      "week": 13,
+      "actual_home_margin": -4.0,
+      "deployed": -1.96109890521016,
+      "prior_challenger": -0.5978107400624803,
+      "phase_challenger": -1.5992311619372448
+    },
+    {
+      "game_id": "401858543",
+      "week": 13,
+      "actual_home_margin": -35.0,
+      "deployed": 6.71042180169777,
+      "prior_challenger": 3.8060449002050327,
+      "phase_challenger": 4.767013845502937
+    },
+    {
+      "game_id": "401858544",
+      "week": 13,
+      "actual_home_margin": 23.0,
+      "deployed": 11.9955575552223,
+      "prior_challenger": 11.416127383213219,
+      "phase_challenger": 10.570897782598824
+    },
+    {
+      "game_id": "401860914",
+      "week": 11,
+      "actual_home_margin": 5.0,
+      "deployed": 10.4112534028283,
+      "prior_challenger": 10.341045153766272,
+      "phase_challenger": 11.145539047496678
+    },
+    {
+      "game_id": "401860915",
+      "week": 11,
+      "actual_home_margin": 17.0,
+      "deployed": -1.60671135808612,
+      "prior_challenger": -1.3344398775782942,
+      "phase_challenger": 0.11406775977900598
+    },
+    {
+      "game_id": "401860916",
+      "week": 11,
+      "actual_home_margin": 2.0,
+      "deployed": 6.66663118265561,
+      "prior_challenger": 5.411238165801799,
+      "phase_challenger": 5.555457104769112
+    },
+    {
+      "game_id": "401860917",
+      "week": 11,
+      "actual_home_margin": 66.0,
+      "deployed": 3.50403102984417,
+      "prior_challenger": 8.346691593651126,
+      "phase_challenger": 8.97385610700004
+    },
+    {
+      "game_id": "401860918",
+      "week": 12,
+      "actual_home_margin": 7.0,
+      "deployed": 16.9581024230011,
+      "prior_challenger": 22.06199703220492,
+      "phase_challenger": 21.942490685614047
+    },
+    {
+      "game_id": "401860919",
+      "week": 12,
+      "actual_home_margin": 7.0,
+      "deployed": 6.98933947540229,
+      "prior_challenger": 8.500851946565842,
+      "phase_challenger": 8.64223443893223
+    },
+    {
+      "game_id": "401860920",
+      "week": 12,
+      "actual_home_margin": 28.0,
+      "deployed": 9.163249979387,
+      "prior_challenger": 6.568045467269017,
+      "phase_challenger": 8.777334042617772
+    },
+    {
+      "game_id": "401860925",
+      "week": 12,
+      "actual_home_margin": -2.0,
+      "deployed": 14.0353050640196,
+      "prior_challenger": 16.114604423497166,
+      "phase_challenger": 16.142008533773975
+    },
+    {
+      "game_id": "401860926",
+      "week": 13,
+      "actual_home_margin": -21.0,
+      "deployed": -16.3680360699075,
+      "prior_challenger": -19.99422715232252,
+      "phase_challenger": -20.5159259597275
+    },
+    {
+      "game_id": "401860927",
+      "week": 13,
+      "actual_home_margin": -28.0,
+      "deployed": 1.50165484251415,
+      "prior_challenger": 2.999887055650869,
+      "phase_challenger": 2.0957612452945353
+    },
+    {
+      "game_id": "401860928",
+      "week": 13,
+      "actual_home_margin": 6.0,
+      "deployed": -6.22950939116669,
+      "prior_challenger": -6.6733962352530325,
+      "phase_challenger": -8.609259806137649
+    },
+    {
+      "game_id": "401860929",
+      "week": 13,
+      "actual_home_margin": 6.0,
+      "deployed": 0.771764178119452,
+      "prior_challenger": 4.007199037553564,
+      "phase_challenger": 1.9727218254935233
+    },
+    {
+      "game_id": "401861967",
+      "week": 11,
+      "actual_home_margin": 24.0,
+      "deployed": -5.41085562697331,
+      "prior_challenger": -6.561720392429871,
+      "phase_challenger": -5.923640160591322
+    },
+    {
+      "game_id": "401861968",
+      "week": 12,
+      "actual_home_margin": 8.0,
+      "deployed": 10.6319514129279,
+      "prior_challenger": 14.936445635316414,
+      "phase_challenger": 13.673720262557486
+    },
+    {
+      "game_id": "401861969",
+      "week": 13,
+      "actual_home_margin": -7.0,
+      "deployed": 1.31981488827638,
+      "prior_challenger": -6.067883193016428,
+      "phase_challenger": -6.811279063876836
+    },
+    {
+      "game_id": "401862824",
+      "week": 11,
+      "actual_home_margin": -11.0,
+      "deployed": 0.663614096513909,
+      "prior_challenger": 0.4086807744457668,
+      "phase_challenger": -0.31800055759900436
+    },
+    {
+      "game_id": "401862825",
+      "week": 11,
+      "actual_home_margin": -1.0,
+      "deployed": -7.29193071705591,
+      "prior_challenger": -13.536785893212604,
+      "phase_challenger": -13.858119659164384
+    },
+    {
+      "game_id": "401862826",
+      "week": 11,
+      "actual_home_margin": 17.0,
+      "deployed": 9.1768390796782,
+      "prior_challenger": 7.7955661925999005,
+      "phase_challenger": 8.42053256391724
+    },
+    {
+      "game_id": "401862827",
+      "week": 11,
+      "actual_home_margin": 19.0,
+      "deployed": -4.64022797842435,
+      "prior_challenger": -6.380646907923789,
+      "phase_challenger": -4.947976251802423
+    },
+    {
+      "game_id": "401862828",
+      "week": 11,
+      "actual_home_margin": -3.0,
+      "deployed": 2.81456898153846,
+      "prior_challenger": -3.2969312061581593,
+      "phase_challenger": -3.1373773728031544
+    },
+    {
+      "game_id": "401862829",
+      "week": 11,
+      "actual_home_margin": -26.0,
+      "deployed": 0.441578351277904,
+      "prior_challenger": 3.4732471173157795,
+      "phase_challenger": 2.8144415590117116
+    },
+    {
+      "game_id": "401862830",
+      "week": 12,
+      "actual_home_margin": -4.0,
+      "deployed": 3.77810806243544,
+      "prior_challenger": 6.700966898062621,
+      "phase_challenger": 5.3506292148264185
+    },
+    {
+      "game_id": "401862831",
+      "week": 12,
+      "actual_home_margin": -4.0,
+      "deployed": 3.19442277578275,
+      "prior_challenger": 6.02491894847853,
+      "phase_challenger": 5.855280327221681
+    },
+    {
+      "game_id": "401862832",
+      "week": 12,
+      "actual_home_margin": 28.0,
+      "deployed": 21.4637867734267,
+      "prior_challenger": 23.76098282167075,
+      "phase_challenger": 24.260223130712554
+    },
+    {
+      "game_id": "401862833",
+      "week": 12,
+      "actual_home_margin": 21.0,
+      "deployed": 0.307427225548427,
+      "prior_challenger": -2.1045284641479465,
+      "phase_challenger": -2.950325639291669
+    },
+    {
+      "game_id": "401862834",
+      "week": 12,
+      "actual_home_margin": 4.0,
+      "deployed": -6.0626491347875,
+      "prior_challenger": -4.782732954363501,
+      "phase_challenger": -4.112428748353888
+    },
+    {
+      "game_id": "401862835",
+      "week": 12,
+      "actual_home_margin": 4.0,
+      "deployed": -5.12392990137227,
+      "prior_challenger": -9.655116596125254,
+      "phase_challenger": -9.770850926653807
+    },
+    {
+      "game_id": "401862836",
+      "week": 12,
+      "actual_home_margin": -2.0,
+      "deployed": 2.36174859697408,
+      "prior_challenger": -3.8596757099463694,
+      "phase_challenger": -5.799659962023667
+    },
+    {
+      "game_id": "401862837",
+      "week": 13,
+      "actual_home_margin": -26.0,
+      "deployed": 3.1790560387424,
+      "prior_challenger": 2.3605632244434274,
+      "phase_challenger": 3.0271212064838875
+    },
+    {
+      "game_id": "401862838",
+      "week": 13,
+      "actual_home_margin": -4.0,
+      "deployed": 17.2371042759441,
+      "prior_challenger": 17.649433894006222,
+      "phase_challenger": 18.568758182308066
+    },
+    {
+      "game_id": "401862839",
+      "week": 13,
+      "actual_home_margin": 10.0,
+      "deployed": 4.97755094314924,
+      "prior_challenger": 7.7025250190744465,
+      "phase_challenger": 7.007477966481231
+    },
+    {
+      "game_id": "401862840",
+      "week": 13,
+      "actual_home_margin": 6.0,
+      "deployed": -2.38398111208726,
+      "prior_challenger": -0.08896906794559417,
+      "phase_challenger": -0.38144448031217176
+    },
+    {
+      "game_id": "401862841",
+      "week": 13,
+      "actual_home_margin": -18.0,
+      "deployed": -3.70720904551921,
+      "prior_challenger": -9.421116963235713,
+      "phase_challenger": -7.177410134051418
+    },
+    {
+      "game_id": "401862842",
+      "week": 13,
+      "actual_home_margin": -2.0,
+      "deployed": -9.2164434388463,
+      "prior_challenger": -14.39029835529718,
+      "phase_challenger": -15.658242466051625
+    },
+    {
+      "game_id": "401862843",
+      "week": 13,
+      "actual_home_margin": 15.0,
+      "deployed": 6.08751401936135,
+      "prior_challenger": 13.688654287906322,
+      "phase_challenger": 12.950683473014031
+    },
+    {
+      "game_id": "401862844",
+      "week": 15,
+      "actual_home_margin": 3.0,
+      "deployed": 2.29125823936671,
+      "prior_challenger": 1.7406995209849505,
+      "phase_challenger": 1.4711128816467607
+    },
+    {
+      "game_id": "401864536",
+      "week": 11,
+      "actual_home_margin": -21.0,
+      "deployed": -4.67955289684858,
+      "prior_challenger": -8.155547166813545,
+      "phase_challenger": -7.72012694712882
+    },
+    {
+      "game_id": "401864537",
+      "week": 11,
+      "actual_home_margin": -8.0,
+      "deployed": -7.13497466477342,
+      "prior_challenger": -7.530206815861712,
+      "phase_challenger": -9.175836935038154
+    },
+    {
+      "game_id": "401864538",
+      "week": 11,
+      "actual_home_margin": 21.0,
+      "deployed": 9.94477940163519,
+      "prior_challenger": 10.48864977748374,
+      "phase_challenger": 11.262994841761278
+    },
+    {
+      "game_id": "401864539",
+      "week": 11,
+      "actual_home_margin": -4.0,
+      "deployed": 16.144852061072,
+      "prior_challenger": 16.326192496981353,
+      "phase_challenger": 16.212082504951695
+    },
+    {
+      "game_id": "401864540",
+      "week": 11,
+      "actual_home_margin": -12.0,
+      "deployed": -12.5574464151249,
+      "prior_challenger": -10.938382217087488,
+      "phase_challenger": -11.00879104949484
+    },
+    {
+      "game_id": "401864541",
+      "week": 12,
+      "actual_home_margin": 8.0,
+      "deployed": 4.287872679209,
+      "prior_challenger": 1.9550843250663024,
+      "phase_challenger": 1.748779175461122
+    },
+    {
+      "game_id": "401864542",
+      "week": 12,
+      "actual_home_margin": -7.0,
+      "deployed": -3.37424433743992,
+      "prior_challenger": -11.071022844553045,
+      "phase_challenger": -10.974793802648374
+    },
+    {
+      "game_id": "401864543",
+      "week": 12,
+      "actual_home_margin": 6.0,
+      "deployed": 22.1401314264694,
+      "prior_challenger": 26.6126447195361,
+      "phase_challenger": 26.265301638347818
+    },
+    {
+      "game_id": "401864544",
+      "week": 12,
+      "actual_home_margin": -2.0,
+      "deployed": -1.57516167825886,
+      "prior_challenger": -4.927353368655488,
+      "phase_challenger": -6.229814009797982
+    },
+    {
+      "game_id": "401864545",
+      "week": 12,
+      "actual_home_margin": 49.0,
+      "deployed": 21.647100770053,
+      "prior_challenger": 23.709707479526195,
+      "phase_challenger": 24.425770751753173
+    },
+    {
+      "game_id": "401864546",
+      "week": 13,
+      "actual_home_margin": 23.0,
+      "deployed": 3.90615972704807,
+      "prior_challenger": 6.702958677215456,
+      "phase_challenger": 5.993566024356108
+    },
+    {
+      "game_id": "401864547",
+      "week": 13,
+      "actual_home_margin": 3.0,
+      "deployed": 8.59967062993042,
+      "prior_challenger": 20.371699866787836,
+      "phase_challenger": 17.62490021412281
+    },
+    {
+      "game_id": "401864548",
+      "week": 13,
+      "actual_home_margin": 20.0,
+      "deployed": 4.78351406156253,
+      "prior_challenger": 6.953169098153075,
+      "phase_challenger": 8.139060711029984
+    },
+    {
+      "game_id": "401864549",
+      "week": 13,
+      "actual_home_margin": -7.0,
+      "deployed": -8.30020446290468,
+      "prior_challenger": -9.297497572995216,
+      "phase_challenger": -9.459730085002235
+    },
+    {
+      "game_id": "401864550",
+      "week": 13,
+      "actual_home_margin": 7.0,
+      "deployed": 8.39061059621592,
+      "prior_challenger": 7.530241503071635,
+      "phase_challenger": 7.902698152694808
+    },
+    {
+      "game_id": "401866458",
+      "week": 11,
+      "actual_home_margin": -28.0,
+      "deployed": -7.69164716110451,
+      "prior_challenger": -12.632113084160903,
+      "phase_challenger": -15.061921666392095
+    },
+    {
+      "game_id": "401866459",
+      "week": 11,
+      "actual_home_margin": 5.0,
+      "deployed": 6.56125359116094,
+      "prior_challenger": 7.209973917058342,
+      "phase_challenger": 5.4302181800853075
+    },
+    {
+      "game_id": "401866460",
+      "week": 11,
+      "actual_home_margin": 17.0,
+      "deployed": -1.84190183777319,
+      "prior_challenger": -1.3721034869091968,
+      "phase_challenger": -1.0855095299214537
+    },
+    {
+      "game_id": "401866461",
+      "week": 11,
+      "actual_home_margin": -21.0,
+      "deployed": -2.47143945213246,
+      "prior_challenger": -2.502041707956419,
+      "phase_challenger": -1.2240453669099298
+    },
+    {
+      "game_id": "401866462",
+      "week": 11,
+      "actual_home_margin": 21.0,
+      "deployed": 12.6111071858732,
+      "prior_challenger": 17.759682867846255,
+      "phase_challenger": 18.19440352457027
+    },
+    {
+      "game_id": "401866463",
+      "week": 11,
+      "actual_home_margin": 24.0,
+      "deployed": 8.97702909691681,
+      "prior_challenger": 15.754355697089535,
+      "phase_challenger": 17.016478875353624
+    },
+    {
+      "game_id": "401866464",
+      "week": 12,
+      "actual_home_margin": 7.0,
+      "deployed": 12.2569630568131,
+      "prior_challenger": 15.263782333060291,
+      "phase_challenger": 14.776042657258492
+    },
+    {
+      "game_id": "401866465",
+      "week": 12,
+      "actual_home_margin": 7.0,
+      "deployed": 14.4768292081049,
+      "prior_challenger": 17.22335013724566,
+      "phase_challenger": 16.847218102419497
+    },
+    {
+      "game_id": "401866466",
+      "week": 12,
+      "actual_home_margin": -17.0,
+      "deployed": -7.21110924817627,
+      "prior_challenger": -10.855417985167337,
+      "phase_challenger": -10.76926930118228
+    },
+    {
+      "game_id": "401866467",
+      "week": 12,
+      "actual_home_margin": -1.0,
+      "deployed": 9.96502188510491,
+      "prior_challenger": 6.826798709957254,
+      "phase_challenger": 6.786362692265455
+    },
+    {
+      "game_id": "401866468",
+      "week": 12,
+      "actual_home_margin": 19.0,
+      "deployed": 17.0587591814275,
+      "prior_challenger": 17.892697698967286,
+      "phase_challenger": 18.362908219775147
+    },
+    {
+      "game_id": "401866469",
+      "week": 12,
+      "actual_home_margin": 19.0,
+      "deployed": 2.53550619788751,
+      "prior_challenger": 1.8732610353966228,
+      "phase_challenger": 0.5773763917490957
+    },
+    {
+      "game_id": "401866470",
+      "week": 13,
+      "actual_home_margin": 5.0,
+      "deployed": 7.80200865959423,
+      "prior_challenger": 8.866265225526648,
+      "phase_challenger": 7.816801101217871
+    },
+    {
+      "game_id": "401866471",
+      "week": 13,
+      "actual_home_margin": -4.0,
+      "deployed": 3.91402664849247,
+      "prior_challenger": 6.804509983678132,
+      "phase_challenger": 5.581573793918758
+    },
+    {
+      "game_id": "401866472",
+      "week": 13,
+      "actual_home_margin": -8.0,
+      "deployed": -8.12768305950186,
+      "prior_challenger": -8.463457638733429,
+      "phase_challenger": -8.755970228436047
+    },
+    {
+      "game_id": "401866473",
+      "week": 13,
+      "actual_home_margin": -3.0,
+      "deployed": -2.33622098063008,
+      "prior_challenger": -3.6786572069653913,
+      "phase_challenger": -4.327162860324265
+    },
+    {
+      "game_id": "401866474",
+      "week": 13,
+      "actual_home_margin": -7.0,
+      "deployed": -4.79874613658926,
+      "prior_challenger": -5.455545663249574,
+      "phase_challenger": -5.39460733931228
+    },
+    {
+      "game_id": "401866475",
+      "week": 13,
+      "actual_home_margin": -3.0,
+      "deployed": 0.0580632372157515,
+      "prior_challenger": 3.4924898017837784,
+      "phase_challenger": 3.5280408601961826
+    },
+    {
+      "game_id": "401869532",
+      "week": 14,
+      "actual_home_margin": 1.0,
+      "deployed": 3.76500227401134,
+      "prior_challenger": -0.3245164104256807,
+      "phase_challenger": 0.42267095647576686
+    },
+    {
+      "game_id": "401869533",
+      "week": 14,
+      "actual_home_margin": 1.0,
+      "deployed": 1.49903992407321,
+      "prior_challenger": 1.9687959623812958,
+      "phase_challenger": 2.539652836355673
+    },
+    {
+      "game_id": "401869534",
+      "week": 14,
+      "actual_home_margin": 10.0,
+      "deployed": 3.97339564026211,
+      "prior_challenger": 11.892163949327589,
+      "phase_challenger": 10.639382950104205
+    },
+    {
+      "game_id": "401869535",
+      "week": 14,
+      "actual_home_margin": -3.0,
+      "deployed": 13.66523847438,
+      "prior_challenger": 11.265733868820138,
+      "phase_challenger": 12.69963240516919
+    },
+    {
+      "game_id": "401869536",
+      "week": 14,
+      "actual_home_margin": -1.0,
+      "deployed": -4.21160879227503,
+      "prior_challenger": -7.965209385482553,
+      "phase_challenger": -9.25190477986953
+    },
+    {
+      "game_id": "401869542",
+      "week": 14,
+      "actual_home_margin": 11.0,
+      "deployed": 14.8874106042786,
+      "prior_challenger": 13.356489658505096,
+      "phase_challenger": 13.080280048192712
+    },
+    {
+      "game_id": "401869545",
+      "week": 14,
+      "actual_home_margin": 17.0,
+      "deployed": 8.43792329736435,
+      "prior_challenger": 8.329088383186965,
+      "phase_challenger": 7.904424009905088
+    },
+    {
+      "game_id": "401869546",
+      "week": 14,
+      "actual_home_margin": 24.0,
+      "deployed": 7.43966460380268,
+      "prior_challenger": 5.251527629812324,
+      "phase_challenger": 5.582069648066773
+    },
+    {
+      "game_id": "401869928",
+      "week": 11,
+      "actual_home_margin": -4.0,
+      "deployed": 0.118070584464696,
+      "prior_challenger": -1.301481327682755,
+      "phase_challenger": -0.9302056721796415
+    },
+    {
+      "game_id": "401869929",
+      "week": 12,
+      "actual_home_margin": 1.0,
+      "deployed": 11.655893282482,
+      "prior_challenger": 13.280240270846685,
+      "phase_challenger": 12.831562268770714
+    },
+    {
+      "game_id": "401869930",
+      "week": 13,
+      "actual_home_margin": 7.0,
+      "deployed": 3.10688207030661,
+      "prior_challenger": 5.002267362723802,
+      "phase_challenger": 5.3187911650585935
+    },
+    {
+      "game_id": "401869937",
+      "week": 11,
+      "actual_home_margin": 7.0,
+      "deployed": 2.19524996406037,
+      "prior_challenger": 1.3672725528568292,
+      "phase_challenger": 1.454660898269547
+    },
+    {
+      "game_id": "401869938",
+      "week": 12,
+      "actual_home_margin": 45.0,
+      "deployed": 12.7587419682856,
+      "prior_challenger": 15.534516938082069,
+      "phase_challenger": 17.11439364863508
+    },
+    {
+      "game_id": "401869939",
+      "week": 13,
+      "actual_home_margin": 14.0,
+      "deployed": 4.0272755485894,
+      "prior_challenger": 4.7597625913457815,
+      "phase_challenger": 4.559558579979235
+    },
+    {
+      "game_id": "401869946",
+      "week": 12,
+      "actual_home_margin": 14.0,
+      "deployed": 9.792264914148,
+      "prior_challenger": 9.324031515652868,
+      "phase_challenger": 9.852141257246883
+    },
+    {
+      "game_id": "401869947",
+      "week": 13,
+      "actual_home_margin": 56.0,
+      "deployed": 12.2123167612644,
+      "prior_challenger": 18.50958786102635,
+      "phase_challenger": 19.356150735729667
+    },
+    {
+      "game_id": "401869952",
+      "week": 11,
+      "actual_home_margin": -17.0,
+      "deployed": -0.600240538376807,
+      "prior_challenger": -1.8529966636119766,
+      "phase_challenger": -2.6790146809439235
+    },
+    {
+      "game_id": "401869953",
+      "week": 12,
+      "actual_home_margin": -38.0,
+      "deployed": -8.75731855915482,
+      "prior_challenger": -8.122929697034099,
+      "phase_challenger": -9.955882212827124
+    },
+    {
+      "game_id": "401869954",
+      "week": 13,
+      "actual_home_margin": 38.0,
+      "deployed": 1.50130298017054,
+      "prior_challenger": -1.2252499212320906,
+      "phase_challenger": -0.23660230349420486
+    },
+    {
+      "game_id": "401869958",
+      "week": 12,
+      "actual_home_margin": 1.0,
+      "deployed": 0.131490485781622,
+      "prior_challenger": -2.3513596523054843,
+      "phase_challenger": -3.062028913901132
+    },
+    {
+      "game_id": "401869959",
+      "week": 13,
+      "actual_home_margin": -2.0,
+      "deployed": -4.06972542195075,
+      "prior_challenger": -2.8387587764298745,
+      "phase_challenger": -3.3851163244173867
+    },
+    {
+      "game_id": "401869969",
+      "week": 11,
+      "actual_home_margin": -21.0,
+      "deployed": -7.21058179257925,
+      "prior_challenger": -12.022003001982707,
+      "phase_challenger": -12.740467679649406
+    },
+    {
+      "game_id": "401870752",
+      "week": 11,
+      "actual_home_margin": 10.0,
+      "deployed": -10.4234652012152,
+      "prior_challenger": -8.144276413084489,
+      "phase_challenger": -6.6322214832751785
+    },
+    {
+      "game_id": "401870769",
+      "week": 11,
+      "actual_home_margin": -19.0,
+      "deployed": -5.14066417479309,
+      "prior_challenger": -8.500667747292475,
+      "phase_challenger": -9.1070945073434
+    },
+    {
+      "game_id": "401870796",
+      "week": 11,
+      "actual_home_margin": 6.0,
+      "deployed": 2.01919078101791,
+      "prior_challenger": 3.666182564391511,
+      "phase_challenger": 4.060162822768516
+    },
+    {
+      "game_id": "401870804",
+      "week": 13,
+      "actual_home_margin": -4.0,
+      "deployed": -3.51135684947553,
+      "prior_challenger": -2.8085894289240403,
+      "phase_challenger": -1.4710811456106367
+    },
+    {
+      "game_id": "401871060",
+      "week": 11,
+      "actual_home_margin": 8.0,
+      "deployed": 5.33340851961802,
+      "prior_challenger": 5.452584361316306,
+      "phase_challenger": 7.091481315653974
+    },
+    {
+      "game_id": "401871061",
+      "week": 11,
+      "actual_home_margin": 5.0,
+      "deployed": 23.0389340722745,
+      "prior_challenger": 21.948933745380607,
+      "phase_challenger": 22.692557008783567
+    },
+    {
+      "game_id": "401871062",
+      "week": 13,
+      "actual_home_margin": -14.0,
+      "deployed": -1.10549021348328,
+      "prior_challenger": 0.7780618922186513,
+      "phase_challenger": 2.026264657543795
+    },
+    {
+      "game_id": "401871063",
+      "week": 13,
+      "actual_home_margin": -23.0,
+      "deployed": -14.9960764720721,
+      "prior_challenger": -13.587584518591388,
+      "phase_challenger": -15.086689507993215
+    },
+    {
+      "game_id": "401871077",
+      "week": 12,
+      "actual_home_margin": -12.0,
+      "deployed": -1.15153938878242,
+      "prior_challenger": -4.168966921114668,
+      "phase_challenger": -5.621479435158142
+    },
+    {
+      "game_id": "401871078",
+      "week": 12,
+      "actual_home_margin": 11.0,
+      "deployed": 6.76600384034196,
+      "prior_challenger": 6.716660310221243,
+      "phase_challenger": 6.940868440990278
+    },
+    {
+      "game_id": "401871079",
+      "week": 12,
+      "actual_home_margin": 5.0,
+      "deployed": 13.7007763477852,
+      "prior_challenger": 11.279847169611216,
+      "phase_challenger": 10.318256824279052
+    },
+    {
+      "game_id": "401871080",
+      "week": 12,
+      "actual_home_margin": 31.0,
+      "deployed": 19.594057837512,
+      "prior_challenger": 17.260467473611186,
+      "phase_challenger": 16.311790032998637
+    },
+    {
+      "game_id": "401871081",
+      "week": 12,
+      "actual_home_margin": -3.0,
+      "deployed": -2.35482800969795,
+      "prior_challenger": -5.617014324918904,
+      "phase_challenger": -6.870550333180747
+    },
+    {
+      "game_id": "401871082",
+      "week": 13,
+      "actual_home_margin": 12.0,
+      "deployed": 11.3308958816579,
+      "prior_challenger": 12.211461707252331,
+      "phase_challenger": 12.988139658148304
+    },
+    {
+      "game_id": "401871083",
+      "week": 13,
+      "actual_home_margin": 14.0,
+      "deployed": 7.18274534674342,
+      "prior_challenger": 5.823444162703763,
+      "phase_challenger": 6.242877598099865
+    },
+    {
+      "game_id": "401871099",
+      "week": 11,
+      "actual_home_margin": 32.0,
+      "deployed": 16.396613897845,
+      "prior_challenger": 19.14932541149621,
+      "phase_challenger": 19.456361830439455
+    },
+    {
+      "game_id": "401871100",
+      "week": 11,
+      "actual_home_margin": 13.0,
+      "deployed": 4.0250797411191,
+      "prior_challenger": 4.881736650979349,
+      "phase_challenger": 4.627327034066774
+    },
+    {
+      "game_id": "401871101",
+      "week": 12,
+      "actual_home_margin": -5.0,
+      "deployed": -4.21824304281717,
+      "prior_challenger": -4.365270286299733,
+      "phase_challenger": -3.9091507703166095
+    },
+    {
+      "game_id": "401871102",
+      "week": 13,
+      "actual_home_margin": -10.0,
+      "deployed": -1.36947331724072,
+      "prior_challenger": -3.424989807813261,
+      "phase_challenger": -3.2789432959422244
+    },
+    {
+      "game_id": "401871103",
+      "week": 13,
+      "actual_home_margin": -17.0,
+      "deployed": 7.98930266231207,
+      "prior_challenger": 8.600227722318106,
+      "phase_challenger": 8.941678660604781
+    },
+    {
+      "game_id": "401874049",
+      "week": 14,
+      "actual_home_margin": 3.0,
+      "deployed": 7.3965934413594,
+      "prior_challenger": 8.72587094581688,
+      "phase_challenger": 9.758245119931539
+    }
+  ],
+  "notes": [
+    "The 2026 replay is not a fresh holdout. Ablations and training-window differences are diagnostic, not a new promoted model.",
+    "Bootstrap uses season/week blocks and freezes predictors at week 11; it measures fitting instability, not game randomness.",
+    "Coefficients may remain correlated. Selection folds are conditional on previous feature research."
+  ]
+}
