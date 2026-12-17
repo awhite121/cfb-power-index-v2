@@ -1,0 +1,5 @@
+__pycache__/
+data/schedule_*.csv
+data/advanced_*.parquet
+challenger_features*.json
+challenger_paired_replay.json
