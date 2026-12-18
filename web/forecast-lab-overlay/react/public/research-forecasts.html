@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111619"><title>Forecast Lab | CFB Index</title>
+<link rel="stylesheet" href="/research-forecasts.css">
+<script defer src="/research-forecasts.js"></script></head>
+<body>
+<header class="top"><div class="top-inner"><a class="brand" href="/#home"><span class="brand-mark">↗</span><span>CFB<span class="gold">/INDEX</span></span></a><nav aria-label="Main navigation"><a href="/#home">Overview</a><a href="/#rankings">Rankings</a><a href="/#teams">Teams</a><a href="/#games">Matchups</a><a href="/#playoffs">Playoffs</a><a href="/#research">Research</a><a class="active" aria-current="page" href="/research-forecasts.html">Forecast Lab</a></nav><span class="season">2026</span></div></header>
+<main>
+<a class="back" href="/#research">← Research</a>
+<div class="hero"><div><div class="eyebrow">PROSPECTIVE VALIDATION · POSTSEASON 2026</div><h1>Forecast Lab</h1><p class="sub">Frozen pregame predictions, evaluated against real final scores. Research models never replace the live headline forecast here.</p></div><div id="lockmeta" class="lockmeta" role="status">Loading locked forecasts…</div></div>
+<section class="cards" id="summary" aria-label="Locked forecast evaluation"></section>
+<section class="section" aria-labelledby="performance-title">
+<div class="section-head"><div><h2 id="performance-title">Model performance</h2><p>Same finalized, identity-verified games for all models. Lower margin error and Brier score are better.</p></div><button id="refresh" class="button">Refresh scores</button></div>
+<div class="panel scroll"><table class="performance"><thead><tr><th>Model</th><th>Matched finals</th><th>MAE ↓</th><th>RMSE ↓</th><th>Winner accuracy</th><th>Brier ↓</th></tr></thead><tbody id="metrics"></tbody></table></div><p id="scorestatus" class="note" aria-live="polite">Waiting for live scores…</p>
+</section>
+<section class="section" aria-labelledby="game-title">
+<div class="section-head"><div><h2 id="game-title">Locked games</h2><p>Margin is projected winner and points; probabilities are shown from the named home team's perspective.</p></div><input id="search" placeholder="Search teams" aria-label="Search teams" type="search"></div>
+<div class="controls"><div class="tabs" id="filters" aria-label="Filter games"><button class="selected" data-filter="all">All</button><button data-filter="cfp">CFP first round</button><button data-filter="pending">Not graded</button><button data-filter="final">Final</button></div><span id="count" class="muted" aria-live="polite"></span></div>
+<div class="panel scroll"><table class="games"><thead><tr><th>Matchup / kickoff CT</th><th>Live ensemble <span>Dec 15 snapshot</span></th><th>Phase challenger <span>Preferred research</span></th><th>Expanded challenger <span>Possession + QB</span></th><th>80% margin interval <span>Home perspective</span></th><th>Result</th><th></th></tr></thead><tbody id="games"></tbody></table></div>
+<div id="empty" class="panel empty" hidden>No games match these filters.</div>
+<p class="note">Prediction intervals are experimental and historically calibrated, not guarantees. Verified availability data was incomplete at the lock; no injury adjustment was applied. These probabilities do not demonstrate an against-the-spread advantage.</p>
+</section>
+<footer><span>CFB Index · Independent model research</span><a href="/research-lock-2026-12-18.json">Original lock JSON ↗</a><a href="https://github.com/awhite121/cfb-power-index-v2/pull/2" target="_blank" rel="noopener noreferrer">Research code ↗</a></footer>
+</main></body></html>
