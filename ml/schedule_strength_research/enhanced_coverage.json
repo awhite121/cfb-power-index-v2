@@ -1,0 +1,37 @@
+{
+  "2022": {
+    "drive_both": 621,
+    "qb_both": 621,
+    "qb_return_both": 0,
+    "talent_both": 0,
+    "games": 621
+  },
+  "2023": {
+    "drive_both": 685,
+    "qb_both": 685,
+    "qb_return_both": 685,
+    "talent_both": 676,
+    "games": 685
+  },
+  "2024": {
+    "drive_both": 701,
+    "qb_both": 701,
+    "qb_return_both": 701,
+    "talent_both": 701,
+    "games": 701
+  },
+  "2025": {
+    "drive_both": 709,
+    "qb_both": 709,
+    "qb_return_both": 709,
+    "talent_both": 709,
+    "games": 709
+  },
+  "2026": {
+    "drive_both": 716,
+    "qb_both": 716,
+    "qb_return_both": 716,
+    "talent_both": 715,
+    "games": 716
+  }
+}
