@@ -23,15 +23,16 @@ CFB Power Index is a full-stack college football analytics platform that combine
 
 ```mermaid
 flowchart TD
-    A[ESPN and SportsDataverse] --> B[Python ingestion and feature engineering]
+    A[ESPN and SportsDataverse] --> B[Python forecasting engine]
     C[CFP committee rankings] --> B
-    B --> D[Ratings, ML and bracket probability engine]
-    D --> E[(Supabase PostgreSQL)]
-    D --> F[Python JSON API]
-    E --> F
-    G[Scheduled refresh and training workers] --> E
-    F --> H[Nginx / Vercel container]
-    H --> I[React + Vite website]
+    G[Scheduled Supabase workers] --> B
+    G --> E[(Supabase prediction ledger)]
+    G --> S[(Public read-only snapshots)]
+    B --> G
+    S --> I[React + Vite website]
+    E --> I
+    B --> F[Python API for detailed and recovery requests]
+    F --> I
 ```
 
 **Stack:** React 19, Vite, JavaScript, Python 3.12, pandas, NumPy, SciPy, scikit-learn, Docker, Nginx, Vercel and Supabase PostgreSQL.
@@ -76,7 +77,7 @@ These results do not justify promoting a new champion. The archived Elo benchmar
 - CFP: committee rankings and postseason scenarios.
 - CollegeFootballData: archived transfer and recruiting data.
 - Supabase: timestamped predictions, rankings, game outcomes, model evaluations, retraining records and weekly reports.
-- Scheduled workers: three-hour primary refresh and model learning, hourly independent score reconciliation, weekly calibration and report generation.
+- Scheduled workers: three-hour primary refresh and model learning, hourly independent score reconciliation, game-day score checks, weekly calibration and report generation.\n- Scheduled public website snapshots: checks every ten minutes with revision-based publication, validated postseason finals, and a lightweight read path for overview, polls and playoff data. [Infrastructure source and tests](infra/web-snapshots/README.md).
 
 ## Current limitations
 
